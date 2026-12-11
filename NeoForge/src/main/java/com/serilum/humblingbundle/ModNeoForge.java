@@ -1,7 +1,7 @@
 package com.serilum.humblingbundle;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.humblingbundle.neoforge.events.NeoForgeEntityDroppingEvent;
 import com.serilum.humblingbundle.util.Reference;
 import net.neoforged.neoforge.common.NeoForge;

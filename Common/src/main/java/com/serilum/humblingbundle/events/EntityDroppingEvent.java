@@ -1,7 +1,7 @@
 package com.serilum.humblingbundle.events;
 
-import com.natamus.collective.data.Constants;
-import com.natamus.collective.functions.TaskFunctions;
+import com.serilum.collective.data.Constants;
+import com.serilum.collective.functions.TaskFunctions;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.Entity;
